@@ -2,7 +2,8 @@
   "projectName": "Front-end-Developer-Interview-Questions",
   "projectOwner": "h5bp",
   "files": [
-    "CONTRIBUTORS.md"
+    "CONTRIBUTORS.md",
+    "README.md"
   ],
   "imageSize": 120,
   "commit": true,
@@ -17,7 +18,10 @@
         "ideas",
         "doc",
         "infra",
-        "review"
+        "review",
+        "question",
+        "talk",
+        "maintenance"
       ]
     },
     {
@@ -934,7 +938,8 @@
       "profile": "http://htmlcssjavascript.com/",
       "contributions": [
         "ideas",
-        "review"
+        "review",
+        "maintenance"
       ]
     },
     {
@@ -945,7 +950,8 @@
       "contributions": [
         "ideas",
         "infra",
-        "review"
+        "review",
+        "maintenance"
       ]
     },
     {
@@ -955,8 +961,11 @@
       "profile": "https://www.linkedin.com/in/vvanchuk/",
       "contributions": [
         "ideas",
-        "review"
+        "review",
+        "maintenance"
       ]
     }
-  ]
+  ],
+  "repoType": "github",
+  "commitConvention": "none"
 }
